@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+*{
+    padding: 10px;
+    background: rgb(92, 102, 102);
+
+
+}
+body{
+    width: 100%;
+    height: 100pv;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.calulator{
+    padding: 20px;
+    border: 3px solid black;
+   border-radius: 17px;
+   background: transparent;
+   box-shadow: 0px 3px 12px #5edddd;
+   
+}
+input{
+    width: 270px;
+    padding: 10px;
+    border: none;
+    margin: 10px;
+    background: transparent;
+    box-shadow: 0px 3px 15px rgba(84, 84, 84, 11);
+    font-size: 40px;
+    text-align: right;
+    cursor: pointer;
+    color: white;
+}
+input::placeholder{
+    color: #ffffff;
+}
+button{
+
+    border: none;
+    width: 45px;
+    height: 45px;
+    color: #dae3e1;
+    font-size: 20px;
+    margin: 10px;
+    background-color: white;
+    border-radius: 50%;
+    background: transparent;
+    box-shadow: -8px -8px 15px rgba(255, 255, 255, 0.2);
+    cursor: pointer;
+}
+.equalbtn{
+    background-color: orange ;
+}
+button.operator{
+    color: rgb(11, 243, 11);
+}
