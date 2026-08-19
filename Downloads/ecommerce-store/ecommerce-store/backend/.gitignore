@@ -1,0 +1,6 @@
+node_modules/
+store.db
+store.db-journal
+store.db-wal
+store.db-shm
+.env
